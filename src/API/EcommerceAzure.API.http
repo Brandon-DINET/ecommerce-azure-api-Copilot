@@ -1,0 +1,6 @@
+@EcommerceAzure.API_HostAddress = http://localhost:5047
+
+GET {{EcommerceAzure.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
